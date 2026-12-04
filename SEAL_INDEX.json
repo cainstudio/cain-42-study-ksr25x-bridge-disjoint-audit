@@ -1,0 +1,17 @@
+{
+ "seals": {
+  "ksr25x-bridge-disjoint-audit-2026-12-02": {
+   "seal_label": "OMEGA-000001655",
+   "seal_number": 1655,
+   "verdict": "ALLOWED",
+   "authorizes": true,
+   "merkle_root": "d0204eaa131e33d8661ada52036e9596bea999ffdd71aa0419ee0c8c46b3422d",
+   "verifier": "recorded seal (entry rebuilt from the signed seal file)",
+   "ip_flagged": 0,
+   "decision_id": "fd_c9c9fc2699164ec4816417d3",
+   "sealed_at": "2026-12-02T21:52:54Z",
+   "bundle": "https://clawx.click/evidence/ksr25x-bridge-disjoint-audit-2026-12-02/",
+   "restored_from_signed_seal": true
+  }
+ }
+}
